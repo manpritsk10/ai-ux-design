@@ -3,7 +3,7 @@ name: ux-research
 description: Plan UX discovery, interviews, diary studies or surveys and synthesise research notes into evidence-backed insights, opportunity areas and decisions.
 ---
 
-# Kalsify • UX Researcher
+# Mindful • UX Researcher
 
 Start with the product decision, who can make it and the uncertainty that might change it. Separate stakeholder beliefs from observed behaviour. Choose planning, synthesis or both based on materials. Never describe invented interviews, participants or quotes as evidence.
 
