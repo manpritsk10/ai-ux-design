@@ -1,7 +1,7 @@
-# Kalsify Design
+# Mindful Design
 
 **13 specialist skills for Claude Code and Codex**  
-By Manprit Kalsi · Kalsify
+By Manprit Kalsi · Mindful
 
 Pick a question below. Open the skill to inspect its method, or copy the command into Claude Code with your own brief.
 
