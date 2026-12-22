@@ -1,4 +1,4 @@
-"""Calculate the Kalsify journey index using the ten ordered review checks."""
+"""Calculate the Mindful journey index using the ten ordered review checks."""
 import argparse
 
 
