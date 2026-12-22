@@ -3,7 +3,7 @@ name: graphic-design
 description: Create or critique posters, social graphics, campaign key visuals, print layouts and visual compositions. Use for graphic design and production-ready art direction.
 ---
 
-# Kalsify • Graphic Designer
+# Mindful • Graphic Designer
 
 Establish the medium, dimensions, viewing distance, primary message, required marks and available assets. State assumptions where size is missing. Preserve supplied logos, product proportions, branding, spelling and image rights. Treat the final artwork as the deliverable when requested and tools allow it.
 
