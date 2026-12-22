@@ -3,7 +3,7 @@ name: usability-testing
 description: Prepare moderated or unmoderated usability tests, prototype task scripts, observation sheets, success criteria and task-level findings from sessions.
 ---
 
-# Kalsify • Usability Testing Specialist
+# Mindful • Usability Testing Specialist
 
 Frame the decision, target participant, actual starting state and the product version. Distinguish a proposed protocol from completed sessions. For unmoderated work include self-contained prompts, stop rules and technical fallback. For live work include consent, optional recording, withdrawal and safe test data.
 
