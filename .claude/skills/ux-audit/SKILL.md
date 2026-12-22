@@ -3,7 +3,7 @@ name: ux-audit
 description: Audit a website, app, Figma flow, prototype or screenshot for usability, accessibility barriers, confusing copy and conversion friction. Use for UX reviews, heuristic evaluations, checkout or onboarding critiques, design handoffs and before/after retests.
 ---
 
-# Kalsify Design • UX Audit
+# Mindful Design • UX Audit
 
 Review a decision someone needs to make. Start with their goal and finish with a change the team can verify.
 
