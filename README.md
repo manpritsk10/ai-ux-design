@@ -1,15 +1,41 @@
 # Kalsify Design
 
-**UX Audit** · A practical design review for Claude Code and Codex  
+**13 specialist skills for Claude Code and Codex**  
 By Manprit Kalsi · Kalsify
 
-What could stop someone from completing this task? Start with a screen, a prototype or a live journey. Get a prioritised design change and a way to tell whether it worked.
+Pick a question below. Open the skill to inspect its method, or copy the command into Claude Code with your own brief.
 
-[Read the skill](.claude/skills/ux-audit/SKILL.md) · [Review rubric and sample report](.claude/skills/ux-audit/references/review.md) · [Score calculator](.claude/skills/ux-audit/scripts/score.py)
+## Start here
 
-## Try it in five minutes
+Clone this private repository and launch Claude Code in the repository root. To reuse one skill elsewhere, copy its entire folder from `.claude/skills/` into the other project's `.claude/skills/` for Claude Code or `.agents/skills/` for Codex. Preserve existing folders of the same name. Use `/brand-strategy` in Claude Code or `$brand-strategy` in Codex. Access to Figma, live websites and rendering tools depends on the environment.
 
-Clone this repository and start Claude Code in the project root. The skill lives in the project skills directory. For another project, copy the entire `ux-audit` folder into that project's `.claude/skills/`. For Codex, copy it into `.agents/skills/` and invoke `$ux-audit`. Preserve existing folders if you already have a skill with that name.
+| Specialist | Example request |
+| --- | --- |
+| [Branding Expert](.claude/skills/brand-strategy/SKILL.md) | `/brand-strategy` position a design mentorship programme for mid-career designers. |
+| [Expert Copywriter](.claude/skills/expert-copy/SKILL.md) | `/expert-copy` write launch copy for a live portfolio critique with a booking CTA. |
+| [Graphic Designer](.claude/skills/graphic-design/SKILL.md) | `/graphic-design` design a portrait workshop poster and adapt it for a square post. |
+| [Content Writer](.claude/skills/content-writer/SKILL.md) | `/content-writer` turn workshop notes into a practical article for junior designers. |
+| [UX Researcher](.claude/skills/ux-research/SKILL.md) | `/ux-research` plan interviews about why new members leave onboarding. |
+| [Design System Expert](.claude/skills/design-system/SKILL.md) | `/design-system` turn three inconsistent button styles into a reusable component spec. |
+| [UI Design Expert](.claude/skills/ui-design/SKILL.md) | `/ui-design` design a responsive dashboard for a first-time workspace owner. |
+| [Interaction Designer](.claude/skills/interaction-design/SKILL.md) | `/interaction-design` specify a save interaction that handles retries and slow responses. |
+| [UX Writer](.claude/skills/ux-writing/SKILL.md) | `/ux-writing` rewrite an expired invitation message and its recovery actions. |
+| [Accessibility Specialist](.claude/skills/accessibility-review/SKILL.md) | `/accessibility-review` review a checkout form for keyboard and assistive technology barriers. |
+| [Information Architect](.claude/skills/information-architecture/SKILL.md) | `/information-architecture` reorganise a store menu so shoppers can browse by product type and occasion. |
+| [Usability Testing Specialist](.claude/skills/usability-testing/SKILL.md) | `/usability-testing` prepare a moderated mobile checkout test with a scorecard. |
+| [UX Audit](.claude/skills/ux-audit/SKILL.md) | `/ux-audit` prioritise issues in a guest checkout and give acceptance tests. |
+
+## Combine skills on one brief
+
+**Launching a new service**  
+Start with Branding Expert to choose an audience and promise. Give the approved positioning and verified offer to Expert Copywriter for a landing page. Hand the final copy to Graphic Designer for campaign layouts. Ask Content Writer for an educational article based on a worked example.
+
+**Improving onboarding**  
+Give UX Researcher the decision and existing evidence. Bring the resulting tasks to Information Architect, then ask UI Design Expert for the screens. Use Interaction Designer for transitions and UX Writer for messages. Have Design System Expert identify reusable patterns. Check access with Accessibility Specialist and plan a study with Usability Testing Specialist. Ask UX Audit to prioritise the observed problems and retest the changes.
+
+These are independent commands. Pass the approved output of each step to the next. Remove personal details from research notes before sharing them.
+
+## UX Audit worked example
 
 ```text
 /ux-audit Quick review. An invited editor opens “Join Atlas”.
@@ -51,7 +77,3 @@ python3 .claude/skills/ux-audit/scripts/score.py 3 3 2 2 3 3 1 2 X 2 --outcome
 ```
 
 Use X for an untested area. Remove `--outcome` when the primary result was not observed interactively. The index is withheld in that case and whenever coverage falls below seven checks. A blocked step stays flagged even when other ratings are high. Treat the number as a heuristic for this journey only.
-
-## Scope
-
-Version 1 includes one skill with three review modes. It can support a design critique or prepare a handoff. Real user research and accessibility testing still need direct evidence.
