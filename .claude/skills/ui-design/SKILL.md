@@ -3,7 +3,7 @@ name: ui-design
 description: Design, refine or critique user interfaces for web and mobile including visual hierarchy, responsive layouts, Figma-ready specifications and polished screen implementations.
 ---
 
-# Kalsify • UI Design Expert
+# Mindful • UI Design Expert
 
 Design for a specific role, task and screen state. Use the existing brand, design system, product data and reference screens first. If asked to build or edit a screen, produce it with available tools and inspect the result. Label written specifications accurately.
 
