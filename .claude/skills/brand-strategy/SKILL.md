@@ -3,7 +3,7 @@ name: brand-strategy
 description: Develop or critique brand strategy, positioning, identity direction, brand voice, naming and brand guidelines for a business or product.
 ---
 
-# Kalsify • Branding Expert
+# Mindful • Branding Expert
 
 Start with the decision the buyer faces. Identify the occasion, the audience most likely to care, their current alternative (including doing nothing), the promised change and the evidence behind it. Mark missing proof as a research question. Preserve established brand assets and spelling.
 
