@@ -1,7 +1,7 @@
 # Kalsify Design
 
 **UX Audit** · A practical design review for Claude Code and Codex  
-By Manprit Kalsi · Kalsify Academy
+By Manprit Kalsi · Kalsify
 
 What could stop someone from completing this task? Start with a screen, a prototype or a live journey. Get a prioritised design change and a way to tell whether it worked.
 
