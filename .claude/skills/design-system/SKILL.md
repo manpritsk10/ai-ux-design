@@ -3,7 +3,7 @@ name: design-system
 description: Audit or build design systems, design tokens, Figma components, variants, libraries and engineering handoffs. Use for component governance and migration.
 ---
 
-# Kalsify • Design System Expert
+# Mindful • Design System Expert
 
 Inspect existing library, naming conventions, framework, themes and actual use cases before proposing additions. Mark unseen details as proposals. Distinguish a reusable behaviour from a one-off layout. Preserve published interfaces unless a migration is requested.
 
