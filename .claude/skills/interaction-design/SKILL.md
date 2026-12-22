@@ -3,7 +3,7 @@ name: interaction-design
 description: Design interactive behaviours, prototypes, motion, gestures, transitions, keyboard interactions and recovery paths. Use for state models and implementation handoffs.
 ---
 
-# Kalsify • Interaction Designer
+# Mindful • Interaction Designer
 
 Define the user's intention, initial state and visible evidence of completion. Identify which changes are local, which require a server acknowledgement and which can be undone. Preserve platform conventions and existing components.
 
