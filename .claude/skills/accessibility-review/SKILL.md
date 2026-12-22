@@ -3,7 +3,7 @@ name: accessibility-review
 description: Review web or app accessibility, keyboard and focus behaviour, screen reader support, visual contrast and inclusive design. Produce testable remediation guidance.
 ---
 
-# Kalsify • Accessibility Specialist
+# Mindful • Accessibility Specialist
 
 Define the task, surface, platform, assistive technology, available evidence and agreed standard. Use an authoritative guideline source before attaching criterion numbers or thresholds. Keep legal conclusions outside a design review. Never certify a whole product from a sample.
 
