@@ -5,9 +5,53 @@ By Manprit Kalsi · Kalsify
 
 Pick a question below. Open the skill to inspect its method, or copy the command into Claude Code with your own brief.
 
-## Start here
+## Run from the command line
 
-Clone this private repository and launch Claude Code in the repository root. To reuse one skill elsewhere, copy its entire folder from `.claude/skills/` into the other project's `.claude/skills/` for Claude Code or `.agents/skills/` for Codex. Preserve existing folders of the same name. Use `/brand-strategy` in Claude Code or `$brand-strategy` in Codex. Access to Figma, live websites and rendering tools depends on the environment.
+With Git and a configured Claude Code installation, run these commands in a new directory.
+
+```sh
+git clone https://github.com/manpritsk10/ai-ux-design.git
+cd ai-ux-design
+claude
+```
+
+Review the project before accepting workspace trust. In Claude Code, try this prompt.
+
+```text
+/ux-writing Rewrite an expired invitation screen. Only the workspace owner can issue a new link.
+```
+
+For Codex on macOS or Linux, run the following from a fresh clone's root. This creates a project-local copy and stops if the destination already exists.
+
+```sh
+mkdir -p .agents && mkdir .agents/skills && cp -R .claude/skills/. .agents/skills/ && codex
+```
+
+Inside Codex, try `$ux-writing Rewrite an expired invitation screen.` For another project, copy only the desired skill folder into its skills directory. The source files are in `.claude/skills/`. Keep existing folders of the same name intact. Access to Figma, websites and rendering tools depends on your environment.
+
+## Contribute a change
+
+Use a separate working directory for your fork. With GitHub CLI installed and authenticated, run the following.
+
+```sh
+gh repo fork manpritsk10/ai-ux-design --clone
+cd ai-ux-design
+git switch -c improve-ux-writing
+```
+
+Edit `.claude/skills/ux-writing/SKILL.md` and try it on a fictional brief. Review your diff for private material before committing. Adjust the path and branch for a different specialist.
+
+```sh
+git diff -- .claude/skills/ux-writing/SKILL.md
+git add .claude/skills/ux-writing/SKILL.md
+git commit -m "Improve UX writing guidance"
+git push -u origin improve-ux-writing
+gh pr create --repo manpritsk10/ai-ux-design --base main --web
+```
+
+Include the example prompt and expected improvement in your pull request. Keep client information and credentials out of public forks and submissions.
+
+## Choose a specialist
 
 | Specialist | Example request |
 | --- | --- |
