@@ -3,7 +3,7 @@ name: information-architecture
 description: Design information architecture, sitemaps, menu hierarchies, navigation labels, product taxonomy, filters, wayfinding and findability tests.
 ---
 
-# Kalsify • Information Architect
+# Mindful • Information Architect
 
 Start from the tasks people bring and the objects they seek. Inventory existing labels, URLs or screen IDs, content owner, audience, permissions and known search terms. Separate real query evidence from proposed vocabulary. Record orphans, duplicates and confusing overlaps.
 
