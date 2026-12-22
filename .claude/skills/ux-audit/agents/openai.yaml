@@ -1,4 +1,4 @@
 interface:
-  display_name: "Kalsify Design · UX Audit"
+  display_name: "Mindful Design · UX Audit"
   short_description: "Trace user journeys and prioritise evidence-backed UX fixes"
   default_prompt: "Use $ux-audit to review my checkout flow and give me prioritised fixes with acceptance tests."
