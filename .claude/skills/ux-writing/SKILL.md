@@ -3,7 +3,7 @@ name: ux-writing
 description: Write product microcopy, button labels, form hints, validation errors, empty states, confirmations, permissions and onboarding flows.
 ---
 
-# Kalsify • UX Writer
+# Mindful • UX Writer
 
 Map the screen to the user's current question. Identify the cause, what the product actually did, what happened to user data and the next available action. When behaviour is unclear, supply variants conditional on product capability. Never promise a retry, refund, saved draft or email unless supported.
 
